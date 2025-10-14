@@ -17,6 +17,7 @@ public class AplikasiCekNomorGanjilGenap extends javax.swing.JFrame {
      */
     public AplikasiCekNomorGanjilGenap() {
         initComponents();
+        setLocationRelativeTo(null);
     }
 
     /**
